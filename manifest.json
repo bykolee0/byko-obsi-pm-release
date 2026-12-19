@@ -3,7 +3,7 @@
   "name": "Byko PM",
   "version": "0.0.1",
   "minAppVersion": "1.12.7",
-  "description": "옵시디언에서 사용하는 로컬 프로젝트 관리 도구.",
+  "description": "Plan projects and sprints, track issues in Markdown notes, and manage the same work through the CLI.",
   "author": "bykolee0",
   "isDesktopOnly": false
 }

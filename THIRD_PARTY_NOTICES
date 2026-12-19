@@ -1,6 +1,9 @@
-Byko PM에 포함된 외부 라이브러리
+Third-party software included in Byko PM
 
-React (react), React DOM (react-dom), Scheduler (scheduler)에 다음 라이선스가 적용됩니다.
+The following license applies to React (react), React DOM (react-dom) and Scheduler (scheduler).
+다음 라이선스는 React, React DOM, Scheduler에 적용됩니다.
+以下のライセンスは React、React DOM、Scheduler に適用されます。
+以下许可证适用于 React、React DOM 和 Scheduler。
 
 MIT License
 

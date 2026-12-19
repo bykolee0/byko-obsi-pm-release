@@ -1,29 +1,43 @@
 # Byko PM
 
-옵시디언 보관함에서 프로젝트, 이슈, 스프린트를 관리합니다. 업무 내용과 진행 기록은 Markdown 노트에 저장됩니다. PM 화면과 로컬 AI에서 같은 업무를 조회하고 수정할 수 있습니다.
+**English** · [한국어](./docs/ko/README.md) · [日本語](./docs/ja/README.md) · [简体中文](./docs/zh-CN/README.md)
 
-**현재 첫 공개 릴리스를 준비하고 있습니다.** 설치 파일과 버전별 변경 사항은 [Releases](https://github.com/bykolee0/byko-obsi-pm-release/releases)에 게시합니다.
+Plan a project in Obsidian and keep each issue in its own Markdown note. Use a board to see what is in progress, open an issue to read its history, or ask an AI assistant to find work that still needs a sprint.
 
-## 사용 방법
+**The first public release is in preparation.** When it’s ready, you’ll find the plugin files and release notes under [Releases](https://github.com/bykolee0/byko-obsi-pm-release/releases). The current interface is in Korean. The steps below include the labels you will see.
 
-1. 설치 후 사용할 보관함에서 Byko PM을 활성화합니다.
-2. 명령 팔레트에서 **Byko PM: 프로젝트 관리 열기**를 선택합니다.
-3. 프로젝트를 만들고 이슈를 추가합니다. 이슈에서 **원본 노트**를 열면 기록된 내용을 확인할 수 있습니다.
+## Try it with a website launch
 
-## AI로 업무 관리하기
+Once you have installed and enabled Byko PM in your vault, open the command palette and search for **Byko PM**. Choose **프로젝트 관리 열기** (Open project management).
 
-데스크톱에서 [Obsidian CLI](https://obsidian.md/help/cli)를 켜고, 같은 컴퓨터에서 터미널을 사용할 수 있는 AI에게 보관함 이름과 원하는 작업을 알려 주세요.
+1. **Create a project.** Choose **프로젝트 → 프로젝트 만들기** (Projects → Create project). Name it *Website launch*.
+2. **Add two issues.** Open the project and choose **이슈 만들기** (Create issue). Add *Check mobile layout* and *Review pricing copy*.
+3. **Schedule one issue.** Under **스프린트 → 스프린트 만들기** (Sprints → Create sprint), create a sprint. Open it and choose **이슈 추가** (Add issues) to add only *Check mobile layout*. Choose **선택 검토** (Review selection), then **확정** (Confirm).
+4. **Find unscheduled work.** In **이슈** (Issues), select **필터 → 스프린트 → 미지정만** (Filter → Sprint → Unassigned only). Of those two issues, only *Review pricing copy* remains. Use **새 보기로 저장** (Save as new view) to reuse this filter when planning the next sprint.
+5. **Check the record.** Open the issue and leave a comment using **댓글** (Comment). Then choose **원본 노트** (Open the original note). The comment is in the issue note alongside the description and activity history.
 
-> 옵시디언의 ‘내 보관함’에서 Byko PM으로 스프린트에 배정되지 않은 이슈를 찾아 프로젝트별로 정리해 줘.
+Switch between **목록** (List) and **보드** (Board) to review the same issues. The project list also offers **타임라인** (Timeline) for comparing project dates.
 
-AI를 사용하지 않아도 PM 화면에서 업무를 관리할 수 있습니다. 외부 AI 도구는 설정에 따라 조회한 노트 내용을 서비스 제공자에게 전송할 수 있습니다. 업무 자료를 다루기 전에 도구의 권한과 데이터 처리 설정을 확인하세요.
+## What changes in your vault
 
-## 이용 조건
+Byko PM creates `PM/Workspace.md` when it initializes a new workspace. Each project, issue and sprint gets a separate Markdown note. An issue keeps its comments, progress and outcomes together.
 
-Byko PM은 소스가 비공개인 플러그인입니다. 개인과 기업은 영리 업무를 포함한 자체 업무에 무료로 사용할 수 있습니다. 플러그인 자체를 수정하거나 외부에 재배포하거나 판매하려면 사전 허락이 필요합니다. 사용자가 작성한 노트와 업무 결과물에 대한 권리는 그대로 유지됩니다.
+You can edit the title (`pm-title`) and priority (`pm-priority`) in the note. Use Byko PM to change status, dates, sprint assignments and relationships. Leave the plugin's metadata blocks intact so it can read the note again.
 
-[Byko PM 사용권](./LICENSE) · [외부 라이브러리 고지](./THIRD_PARTY_NOTICES)
+## Work with an AI assistant
 
-## 문제 신고
+AI is optional. On desktop, enable the [Obsidian CLI](https://obsidian.md/help/cli) and use an assistant that can run local terminal commands. Give it the vault name and a task. You can keep the PM tab closed.
 
-[GitHub Issues](https://github.com/bykolee0/byko-obsi-pm-release/issues)에 사용 중인 옵시디언과 플러그인의 버전, 운영체제, 재현 방법을 알려 주세요. 공개 게시판이므로 실제 업무 내용이나 보관함 파일 대신 가상의 예시를 사용해 주세요.
+> In my “Work” Obsidian vault, use Byko PM to list issues with no sprint, grouped by project. Show each issue's code and priority. Don't change anything.
+
+An assistant with CLI access can also update issues. Review your assistant's permissions and data settings before sharing work material. Depending on its configuration, the assistant may send note content to its provider.
+
+## License and support
+
+Byko PM is closed source. Individuals and organizations can use it free of charge, including for commercial work and client projects. Modifying, externally redistributing or selling the plugin requires prior written permission. You retain your rights to your notes and work.
+
+**License** · [English](./LICENSE) · [한국어](./docs/ko/LICENSE.md) · [日本語](./docs/ja/LICENSE.md) · [简体中文](./docs/zh-CN/LICENSE.md)
+
+[Third-party notices](./THIRD_PARTY_NOTICES)
+
+Report problems in [GitHub Issues](https://github.com/bykolee0/byko-obsi-pm-release/issues). Include your operating system, Obsidian and plugin versions, and steps to reproduce the problem. Issues are public, so use sample data and keep private vault files out of reports.
