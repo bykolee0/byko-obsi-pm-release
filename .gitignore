@@ -14,3 +14,10 @@
 /docs/*/*
 !/docs/*/README.md
 !/docs/*/LICENSE.md
+
+# Only these reviewed demo images are public.
+!/images/
+/images/*
+!/images/issues.png
+!/images/board.png
+!/images/timeline.png
